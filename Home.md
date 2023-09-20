@@ -42,13 +42,13 @@ console.log(JSON.parse(pcc.changeElementState('train', '119abc', 'evacUitp', 2))
 
 **Cette fonction permet de changer un train d'un canton selon un sens donné (1 ou 2).**
 <br>
-Cette fonction prends comme arguments: 
+Cette fonction admets comme arguments: 
 <br>
 
 * L'ID du train concerné par le mouvement => _string_
 * Le sens de marche (1 ou 2) => _int_
 
-Node: si un itinéraire dans le bon sens est actif, le train est **automatiquement envoyé sur les cantons correspondants** quand il passe sur le canton correspondant. Si un itinéraire contraire au sens de marche est actif, le train est **systématiquement envoyé sur le canton d'après**, comme un déplacement normal, en ignorant l'itinéraire.
+Node: si un itinéraire dans le bon sens est actif, le train est **automatiquement envoyé sur les cantons correspondants** quand il passe sur le canton concerné. Si un itinéraire contraire au sens de marche est actif, le train est **systématiquement envoyé sur le canton d'après**, comme un déplacement normal, en ignorant l'itinéraire.
 
 > Exemple:
 <br>
@@ -62,7 +62,7 @@ pcc.moveTrain('2', 1) //Bouger le train 2 sur le sens 1
 
 **Cette fonction permet de recevoir des informations par rapport aux itinéraires / un itinéraire donné.**
 <br>
-Cette fonction prends comme arguments: 
+Cette fonction admets comme arguments: 
 <br>
 
 * Le mode d'appel (list ou online) => _string_ => En mode list, la réponse est un Array des itinéraires sous la forme `{ code: '1201_1402', active: false, section: '1' }`. En mode online, la réponse est une Boolean qui retourne la vérité de l'activité d'un itinéraire donné (dans ce cas là il faut renseigner l'argument `code`).
@@ -87,14 +87,14 @@ Cette fonction prends comme arguments:
 * L'élement soumis au changement (train ou station) => _string_
 * L'identifiant (train) / le nom (station) de l'élement sujet au changement => _string_
 * L'état à changer => _string_
-* La nouvelle valeur de l'élement (2 si anomalie, true si normal, false si éteint) => _int_ ou _boolean_
+* La nouvelle valeur de l'état cible (2 si anomalie, true si normal, false si éteint) => _int_ ou _boolean_
 
 > Exemple:
 <br>
 
 ```js
 pcc.changeElementState('station', 'MSTO V1', 'DSO', true) //Changer l'état DSO en actif sur la station MSTO V1.
-pcc.changeElementState('train', '2', 'doorsOpenedPV', false) //Changer l'état de l'ouverture porte véhicule en actif sur le train 2.
+pcc.changeElementState('train', '2', 'doorsOpenedPV', false) //Changer l'état de l'ouverture porte véhicule en inactif sur le train 2.
 ```
 
 * ## triggerSpecialAction
@@ -102,7 +102,7 @@ pcc.changeElementState('train', '2', 'doorsOpenedPV', false) //Changer l'état d
 
 **Cette fonction permet de déclancher un évennement sur un élement.**
 <br>
-Cette fonction prends comme arguments: 
+Cette fonction admets comme arguments: 
 <br>
 
 * L'élement soumis au changement (train ou station) => _string_
