@@ -42,7 +42,7 @@ console.log(JSON.parse(pcc.changeElementState('train', '119abc', 'evacUitp', 2))
 
 **Cette fonction permet de changer un train d'un canton selon un sens donné (1 ou 2).**
 <br>
-Cette fonction admets comme arguments: 
+Cette fonction admet comme arguments: 
 <br>
 
 * L'ID du train concerné par le mouvement => _string_
@@ -62,7 +62,7 @@ pcc.moveTrain('2', 1) //Bouger le train 2 sur le sens 1
 
 **Cette fonction permet de recevoir des informations par rapport aux itinéraires / un itinéraire donné.**
 <br>
-Cette fonction admets comme arguments: 
+Cette fonction admet comme arguments: 
 <br>
 
 * Le mode d'appel (list ou online) => _string_ => En mode list, la réponse est un Array des itinéraires sous la forme `{ code: '1201_1402', active: false, section: '1' }`. En mode online, la réponse est une Boolean qui retourne la vérité de l'activité d'un itinéraire donné (dans ce cas là il faut renseigner l'argument `code`).
@@ -81,7 +81,7 @@ pcc.itiInfo('online', '1201_1401') //Savoir si l'itinéraire 1201_1401 est en li
 
 **Cette fonction permet de changer la valeur d'un état d'un élement par un autre.**
 <br>
-Cette fonction prends comme arguments: 
+Cette fonction admet comme arguments: 
 <br>
 
 * L'élement soumis au changement (train ou station) => _string_
@@ -100,9 +100,9 @@ pcc.changeElementState('train', '2', 'doorsOpenedPV', false) //Changer l'état d
 * ## triggerSpecialAction
 <br>
 
-**Cette fonction permet de déclancher un évennement sur un élement.**
+**Cette fonction permet de déclancher un événement sur un élement.**
 <br>
-Cette fonction admets comme arguments: 
+Cette fonction adme comme arguments: 
 <br>
 
 * L'élement soumis au changement (train ou station) => _string_
@@ -110,7 +110,7 @@ Cette fonction admets comme arguments:
 * L'évennement à déclancher => _string_
 * Les arguments de déclanchement de la fonction (se référer à la table ci-dessous) => _object_
 
-| Évennement    | Élement | Arguments |
+| Événement    | Élement | Arguments |
 | -------- | ------- | ------- |
 | emCall  | train    | caller: `UCA` ou `PILOT`|
 
