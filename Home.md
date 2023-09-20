@@ -27,6 +27,7 @@ Les fonctions renvoient toujours une valeur lors de l'appel de celles-ci. C'est 
 * Un message explicatif (_message_)
 * Parfois, une autre valeur est envoyée, souvent un Array de valeurs correctes (et détaillées) en cas d'erreur (_reponse_)
 <br>
+
 > Exemple:
 <br>
 
