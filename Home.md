@@ -102,7 +102,7 @@ pcc.changeElementState('train', '2', 'doorsOpenedPV', false) //Changer l'état d
 
 **Cette fonction permet de déclancher un événement sur un élement.**
 <br>
-Cette fonction adme comme arguments: 
+Cette fonction admet comme arguments: 
 <br>
 
 * L'élement soumis au changement (train ou station) => _string_
@@ -119,4 +119,29 @@ Cette fonction adme comme arguments:
 
 ```js
 pcc.changeElementState('train', '2', 'emCall', { caller: 'UCA' }) //Déclancher un appel de détresse sur le train 2, envoyé par le Matériel Roulant (ou Unité de Contrôle des Alarmes)
+```
+
+* ## manageTrains
+<br>
+
+**Cette fonction permet de gérer la création, la destruction et la modification de trains**
+<br>
+Cette fonction admet comme arguments: 
+<br>
+
+* L'opération à effectuer sur l'élement (spawn ou remove) => _string_
+* L'identifiant de l'élement sujet au changement => _string_
+* Les arguments de déclanchement de la fonction (se référer à la table ci-dessous) => _object_
+
+| Événement    | Arguments |
+| -------- | ------- |
+| spawn  | initial: `set` ou `unset`; owner: _string_; type: _string_; |
+| remove  |  |
+
+> Exemple:
+<br>
+
+```js
+pcc.manageTrains('spawn', '19', { initial: 'set', owner: 'Amaury', type: 'MP14' }) //Faire spawn un train d'ID 19 obtenu par Amaury, déjà préparé et de matériel MP14.
+pcc.manageTrains('remove', '19') //Faire disparaitre un train d'ID 19
 ```
