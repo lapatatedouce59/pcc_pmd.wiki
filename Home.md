@@ -133,7 +133,7 @@ Cette fonction admet comme arguments:
 * L'identifiant de l'élement sujet au changement => _string_
 * Les arguments de déclanchement de la fonction (se référer à la table ci-dessous) => _object_
 
-| Événement    | Arguments |
+| Opération    | Arguments |
 | -------- | ------- |
 | spawn  | initial: `set` ou `unset`; owner: _string_; type: _string_; |
 | remove  |  |
