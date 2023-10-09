@@ -1,4 +1,4 @@
-# Bienvenue dans la documentation du PCC!
+# Bienvenue dans la documentation de l'API interne du PCC!
 Cette documentation concerne actuellement seulement le fichier communicatif entre le serveur du PCC et le serveur Multijoueur. <br>
 _Le repos étant très actif, si vous trouvez un bug, considérez la création d'une issue :)_
 
