@@ -7,6 +7,6 @@ Si vous repérez des erreurs, merci de me contacter sur Discord (_patatedouce.de
 Wiki décomposé en 2 parties:
 
 - [Documentation de l'API interne](https://github.com/lapatatedouce59/pcc_pmd/wiki/API-Interne)
-- [Procédures d'incidents](https://github.com/lapatatedouce59/pcc_pmd/wiki/API-Interne)
+- [Procédures d'incidents](https://github.com/lapatatedouce59/pcc_pmd/wiki/Incidents-et-procédures)
 
 Bonne lecture!
