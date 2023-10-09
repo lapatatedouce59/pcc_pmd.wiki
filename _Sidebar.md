@@ -8,4 +8,4 @@
 # Navigation
 [Documentation API Interne](https://github.com/lapatatedouce59/pcc_pmd/wiki/API-Interne)
 
-[Procédures d'incidents](https://github.com/lapatatedouce59/pcc_pmd/wiki/API-Interne)
+[Procédures d'incidents](https://github.com/lapatatedouce59/pcc_pmd/wiki/Incidents-et-procédures)
