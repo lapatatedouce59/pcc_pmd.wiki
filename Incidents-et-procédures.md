@@ -20,3 +20,16 @@ Les formats proposent des télécommandes sous la forme de boutons mais proposen
 | Clignotant au rouge | Anomalie de l'élément, non acquittée par l'opérateur. Il est accompagné d'un son répété.           |
 
 ## B. Les outils annexes
+D'autres outils de commandes et de visualisation sont à disposition des opérateurs:
+- La Vue Rapide des Anomalies (permet de voir rapidement quelle alarme est en anomalie afin de l'acquitter)
+- Le Tableau de Contrôle Optique (permet de voir rapidement la position des train, les itinéraire d'aiguilles, l'état des stations et l'état des sections électriques)
+- La Platine Logique de Traction Principale (permet de contrôler l'énergie de traction, la fréquence de sécurité et d'autres paramètres principaux)
+- La platine sonorisation (permet de consulter les appels de détresse, communiquer avec les conducteurs...)
+
+Le TCO est pourvu d'ailleurs d'une vue des états des stations, sous forme d'un carré coloré au dessus de la station. On distingue plusieurs couleurs:
+
+(Tableau)
+
+# 2. Procédure réactionnelle en cas d'alarme
+## A. Les types d'alarmes
+Les alarmes sont
