@@ -19,6 +19,8 @@ Les formats proposent des télécommandes sous la forme de boutons mais proposen
 | Allumé au rouge     | Anomalie de l'élément, acquittée par un opérateur.                                                 |
 | Clignotant au rouge | Anomalie de l'élément, non acquittée par l'opérateur. Il est accompagné d'un son répété.           |
 
+> Remarque: Certains formats produisent des sons différents en cas d'alarme.
+
 ## B. Les outils annexes
 D'autres outils de commandes et de visualisation sont à disposition des opérateurs:
 - La Vue Rapide des Anomalies (permet de voir rapidement quelle alarme est en anomalie afin de l'acquitter)
@@ -32,4 +34,6 @@ Le TCO est pourvu d'ailleurs d'une vue des états des stations, sous forme d'un 
 
 # 2. Procédure réactionnelle en cas d'alarme
 ## A. Les types d'alarmes
-Les alarmes sont
+Les alarmes peuvent être classés en 2 catégories: les **acquittables** et les **permanentes**.
+
+Les alarmes acquittables sont declanchées par une anomalie ponctuelle sans un niveau de sécurité extrême. Les alarmes permanentes sont en état d'alarme tant que l'anomalie est toujours présente. Elle sont souvent declanchées par le Pilote Automatique de Ligne. Elles peuvent être de toute nature: non respect d'une télécommande, Perte de Détection Positive, alarme Logique d'Itinéraire...
