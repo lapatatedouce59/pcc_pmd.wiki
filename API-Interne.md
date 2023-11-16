@@ -315,7 +315,7 @@ Cette fonction admet comme arguments:
 <br>
 
 ```js
-pcc.changeElementState('train', '2', 'emCall', { caller: 'UCA' }) //Déclancher un appel de détresse sur le train 2, envoyé par le Matériel Roulant (ou Unité de Contrôle des Alarmes)
+pcc.triggerSpecialAction('train', '2', 'emCall', { caller: 'UCA' }) //Déclancher un appel de détresse sur le train 2, envoyé par le Matériel Roulant (ou Unité de Contrôle des Alarmes)
 ```
 
 * ## manageTrains
