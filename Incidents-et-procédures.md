@@ -24,6 +24,7 @@ Les formats proposent des télécommandes sous la forme de boutons mais proposen
 ## B. Les outils annexes
 D'autres outils de commandes et de visualisation sont à disposition des opérateurs:
 - La Vue Rapide des Anomalies (permet de voir rapidement quelle alarme est en anomalie afin de l'acquitter)
+- L'enregistreur d'état (permet de voir rapidement les changements d'états et alarmes)
 - Le Tableau de Contrôle Optique (permet de voir rapidement la position des train, les itinéraire d'aiguilles, l'état des stations et l'état des sections électriques)
 - La Platine Logique de Traction Principale (permet de contrôler l'énergie de traction, la fréquence de sécurité et d'autres paramètres principaux)
 - La platine sonorisation (permet de consulter les appels de détresse, communiquer avec les conducteurs...)
@@ -37,3 +38,12 @@ Le TCO est pourvu d'ailleurs d'une vue des états des stations, sous forme d'un 
 Les alarmes peuvent être classés en 2 catégories: les **acquittables** et les **permanentes**.
 
 Les alarmes acquittables sont declanchées par une anomalie ponctuelle sans un niveau de sécurité extrême. Les alarmes permanentes sont en état d'alarme tant que l'anomalie est toujours présente. Elle sont souvent declanchées par le Pilote Automatique de Ligne. Elles peuvent être de toute nature: non respect d'une télécommande, Perte de Détection Positive, alarme Logique d'Itinéraire...
+Une inhibition du klaxon d'état est possible.
+Une fois que le défaut disparaît, il est possible d'acquitter l'alarme pour la faire disparaître.
+
+## B. Acquittement des alarmes
+En cas d'anomalie, un opérateur ne doit pas acquitter l'alarme machinalement (sauf si l'anomalie est attendue suite à une action d'un opérateur ou agent, et dans ce cas là il est interdit d'acquitter une alarme qui ne lui concerne pas). Il doit:
+- vérifier les éléments en anomalie
+- lire les enregistrements d'état pour comprendre la logique de l'anomalie
+- prendre les mesures adaptées pour la sécurité
+- acquitter si le problème a bien été compris et saisis
