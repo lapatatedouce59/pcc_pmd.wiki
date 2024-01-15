@@ -37,6 +37,7 @@ console.log(JSON.parse(pcc.changeElementState('train', '119abc', 'evacUitp', 2))
 ```
 
 # 3. Description des fonctions
+**ATTENTION: PARTIE EN RÉÉCRITURE, CERTAINES FONCTIONS SONT DEPRECIÉES!**
 * ## moveTrain 
 <br>
 
